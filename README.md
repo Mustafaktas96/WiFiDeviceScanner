@@ -1,2 +1,2 @@
 # WiFiDeviceScanner
-WiFi Device Android App
+WiFi Device -Ağ kontrol Android App
