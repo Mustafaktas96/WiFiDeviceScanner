@@ -1,6 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "V31",
-  "releaseNotes": "HATALAR GİDERİLDİ,İZİNLER ANDROİD İŞLEVLERİNDEN DOLAYI EKLENDİ",
-  "downloadUrl": "https://github.com/Mustafaktas96/WiFiDeviceScanner/releases/download/V31/WIFI.Device.-.Ag.kontrol.uygulamasi.v31.apk"
+  "versionCode": 32,
+  "versionName": "v32",
+  "releaseNotes": "3D çanak uydu simgesi, imza hazırlığı ve hata düzeltmeleri.",
+  "downloadUrl": "https://github.com/Mustafaktas96/WiFiDeviceScanner/releases/download/v32/Wifi.Device.-.Ag.kontrol.uygulamasi.V32.apk",
+  "sha256": "<V32_APK_SHA256_DEGERI>"
 }
